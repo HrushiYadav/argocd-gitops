@@ -1,0 +1,6 @@
+helmChartPath: charts/portfolio
+namespace: apps
+
+image:
+  repository: portfolio
+  tag: latest

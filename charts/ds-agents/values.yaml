@@ -1,0 +1,21 @@
+replicaCount: 1
+
+image:
+  repository: ds-agents
+  tag: latest
+  pullPolicy: Never
+
+service:
+  type: NodePort
+  port: 8501
+  nodePort: 30001
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 256Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
+
+env: []

@@ -1,0 +1,14 @@
+helmChartPath: charts/ds-agents
+namespace: apps
+
+image:
+  repository: ds-agents
+  tag: latest
+
+env:
+  - name: AZURE_OPENAI_ENDPOINT
+    value: "https://your-resource.openai.azure.com/"
+  - name: AZURE_OPENAI_API_KEY
+    value: "your-api-key"
+  - name: AZURE_OPENAI_DEPLOYMENT
+    value: "gpt-4o"
